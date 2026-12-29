@@ -1,16 +1,13 @@
-// Last updated: 17/07/2026, 15:14:55
-class Solution {
-    public int climbStairs(int n) {
-        if (n <= 2) return n;
-
-        int a = 1, b = 2;
-
-        for (int i = 3; i <= n; i++) {
-            int c = a + b;
-            a = b;
-            b = c;
-        }
-
-        return b;
-    }
-}
+// Last updated: 29/12/2026, 15:52:34
+1class Solution {
+2    public int climbStairs(int n) {
+3        if (n <= 2) return n;
+4        int a = 1, b = 2;
+5        for (int i = 3; i <= n; i++) {
+6            int c = a + b;
+7            a = b;
+8            b = c;
+9        }
+10        return b;
+11    }
+12}
